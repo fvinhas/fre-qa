@@ -11,6 +11,7 @@ type: software
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-04"
+doi: "10.5281/zenodo.24843640"
 repository-code: "https://github.com/fvinhas/fre-qa"
 keywords:
   - question answering

@@ -126,5 +126,9 @@ from the CVM.
 
 ## Citation
 
-See `CITATION.cff`. Data: Vinhas, F. D. V. (2026). *FRE-QA v1.0: question answering over Brazilian Reference Forms*
-[Data set]. Zenodo. <https://doi.org/10.5281/zenodo.24842607>
+See `CITATION.cff`.
+
+- Data: Vinhas, F. D. V. (2026). *FRE-QA v1.0: question answering over Brazilian Reference Forms* [Data set]. Zenodo.
+  <https://doi.org/10.5281/zenodo.24842607>
+- Code: Vinhas, F. D. V. (2026). *FRE-QA: question answering over Brazilian Reference Forms (code)*, version 1.0.0
+  [Software]. Zenodo. <https://doi.org/10.5281/zenodo.24843641> (all versions: <https://doi.org/10.5281/zenodo.24843640>)
