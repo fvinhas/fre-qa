@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use FRE-QA, please cite it as below."
-title: "FRE-QA: question answering over Brazilian Reference Forms (code and data)"
+title: "FRE-QA: question answering over Brazilian Reference Forms (code)"
+abstract: "Code that builds the FRE-QA benchmark from the CVM open data, runs the retrieval and generation experiments and scores them. The data are on Zenodo (https://doi.org/10.5281/zenodo.24842607)."
 authors:
   - family-names: "Vinhas"
     given-names: "Felipe Domingues Vieira"
@@ -9,13 +10,8 @@ authors:
 type: software
 license: MIT
 version: "1.0.0"
-# doi: software DOI, fill in after the GitHub release is archived on Zenodo
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24842607"
-    description: "FRE-QA v1.0 data set (Zenodo)"
+date-released: "2026-12-04"
 repository-code: "https://github.com/fvinhas/fre-qa"
-date-released: "2027-01-01"   # fill in on release
 keywords:
   - question answering
   - retrieval-augmented generation
@@ -23,3 +19,14 @@ keywords:
   - Portuguese
   - regulatory filings
   - CVM
+references:
+  - type: dataset
+    title: "FRE-QA v1.0: question answering over Brazilian Reference Forms"
+    authors:
+      - family-names: "Vinhas"
+        given-names: "Felipe Domingues Vieira"
+        orcid: "https://orcid.org/0009-0007-0461-7023"
+    doi: "10.5281/zenodo.24842607"
+    publisher:
+      name: "Zenodo"
+    year: 2026
