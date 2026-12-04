@@ -1,0 +1,9 @@
+# The benchmark pipeline (reconstruction, question generation, confirmation, scoring) uses only the standard library.
+# Dense retrieval and the mixed-effects model need:
+numpy>=2.5
+pandas>=3.1
+scipy>=1.18
+statsmodels>=0.15
+patsy>=1.0
+# API runs:
+anthropic>=2.8

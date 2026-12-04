@@ -1,0 +1,201 @@
+{
+  "_sobre": "Modelos de pergunta do FRE-QA v1 (versão 1.1, usada no FRE-QA v1.0). Cada tipo tem 3 paráfrases fixas; {campos} são preenchidos por gerar_freqa.py com os CSVs estruturados da CVM. 'secao' é onde a resposta deve estar no formulário; 'rotulos' são palavras que precisam aparecer perto do valor na checagem contextual (verificar_gabarito.py).",
+  "versao": "1.1-rascunho",
+  "tipos": {
+    "auditor": {
+      "csv": "auditor",
+      "secao": "9.1",
+      "resposta": "entidade",
+      "rotulos": [
+        "auditor",
+        "auditoria",
+        "razão social"
+      ],
+      "parafrases": [
+        "Qual é a empresa de auditoria independente atualmente contratada pela companhia?",
+        "Quem audita as demonstrações financeiras da companhia hoje?",
+        "Informe a razão social do auditor independente em exercício na companhia."
+      ]
+    },
+    "capital_valor": {
+      "csv": "capital_social",
+      "secao": "12.1",
+      "resposta": "moeda",
+      "rotulos": [
+        "capital"
+      ],
+      "parafrases": [
+        "Qual é o valor do capital {tipo_capital_min} da companhia?",
+        "A quanto monta o capital {tipo_capital_min} da companhia, em reais?",
+        "Informe o valor, em R$, do capital {tipo_capital_min} da companhia."
+      ]
+    },
+    "capital_acoes": {
+      "csv": "capital_social",
+      "secao": "12.1",
+      "resposta": "numero",
+      "rotulos": [
+        "ações",
+        "capital"
+      ],
+      "parafrases": [
+        "Em quantas ações se divide o capital {tipo_capital_min} da companhia?",
+        "Qual a quantidade total de ações do capital {tipo_capital_min} da companhia?",
+        "Quantas ações, no total, compõem o capital {tipo_capital_min} da companhia?"
+      ]
+    },
+    "empregados_regiao": {
+      "csv": "empregado_posicao_local",
+      "secao": "10.1A",
+      "resposta": "numero",
+      "rotulos": [
+        "{regiao}",
+        "{posicao}"
+      ],
+      "parafrases": [
+        "Quantos empregados em posições de {posicao_min} a companhia tem na região {regiao}?",
+        "Qual o número de empregados de {posicao_min} da companhia localizados na região {regiao}?",
+        "Na região {regiao}, quantos empregados a companhia tem em posições de {posicao_min}?"
+      ]
+    },
+    "empregados_idade": {
+      "csv": "empregado_local_faixa_etaria",
+      "secao": "10.1A",
+      "resposta": "numero",
+      "rotulos": [
+        "{local}",
+        "{faixa_rotulo}"
+      ],
+      "parafrases": [
+        "Quantos empregados com {faixa_texto} a companhia tem na região {local}?",
+        "Na região {local}, qual o número de empregados da companhia com {faixa_texto}?",
+        "Qual a quantidade de empregados da companhia na região {local} com {faixa_texto}?"
+      ]
+    },
+    "acionistas_pf": {
+      "csv": "distribuicao_capital",
+      "secao": "6.3",
+      "resposta": "numero",
+      "rotulos": [
+        "pessoas físicas",
+        "acionistas"
+      ],
+      "parafrases": [
+        "Quantos acionistas pessoas físicas a companhia possui?",
+        "Qual o número de acionistas pessoa física da companhia?",
+        "Informe a quantidade de acionistas pessoas físicas da companhia."
+      ]
+    },
+    "acionistas_pj": {
+      "csv": "distribuicao_capital",
+      "secao": "6.3",
+      "resposta": "numero",
+      "rotulos": [
+        "pessoas jurídicas",
+        "acionistas"
+      ],
+      "parafrases": [
+        "Quantos acionistas pessoas jurídicas a companhia possui?",
+        "Qual o número de acionistas pessoa jurídica da companhia?",
+        "Informe a quantidade de acionistas pessoas jurídicas da companhia."
+      ]
+    },
+    "acoes_circulacao": {
+      "csv": "distribuicao_capital",
+      "secao": "6.3",
+      "resposta": "percentual",
+      "rotulos": [
+        "circulação"
+      ],
+      "parafrases": [
+        "Qual o percentual do total de ações da companhia que está em circulação?",
+        "Que parcela (%) do total de ações da companhia está em circulação no mercado?",
+        "Qual a porcentagem total de ações em circulação da companhia?"
+      ]
+    },
+    "comite": {
+      "csv": "membro_comite",
+      "secao": "7.4",
+      "resposta": "sim_nao",
+      "rotulos": [
+        "{comite}"
+      ],
+      "parafrases": [
+        "A companhia possui {comite_artigo}?",
+        "Existe {comite_artigo} na estrutura de governança da companhia?",
+        "A companhia tem {comite_artigo} instalado?"
+      ]
+    },
+    "remuneracao_orgao": {
+      "csv": "remuneracao_total_orgao",
+      "secao": "8.2",
+      "resposta": "moeda",
+      "rotulos": [
+        "{orgao}",
+        "remuneração"
+      ],
+      "parafrases": [
+        "Qual foi a remuneração total {orgao_de} no exercício social encerrado em {ano_fim}?",
+        "Quanto a companhia pagou, no total, {orgao_a} no exercício de {ano_fim}?",
+        "Informe o valor total da remuneração {orgao_de} referente ao exercício social de {ano_fim}."
+      ]
+    },
+    "membros_orgao": {
+      "csv": "remuneracao_total_orgao",
+      "secao": "8.2",
+      "resposta": "numero",
+      "rotulos": [
+        "{orgao}",
+        "membros"
+      ],
+      "parafrases": [
+        "Qual foi o número médio de membros {orgao_de} no exercício social encerrado em {ano_fim}, contando todos os membros, remunerados ou não?",
+        "No exercício de {ano_fim}, quantos membros {orgao_de} houve em média (média anual, incluindo os não remunerados)?",
+        "Qual o número médio anual de membros {orgao_de} no exercício de {ano_fim}, remunerados ou não?"
+      ]
+    },
+    "remuneracao_media": {
+      "csv": "remuneracao_total_orgao",
+      "secao": "8.2",
+      "resposta": "moeda",
+      "multiplos_saltos": true,
+      "rotulos": [
+        "{orgao}",
+        "remuneração"
+      ],
+      "parafrases": [
+        "Qual foi a remuneração total média por membro {orgao_de} no exercício de {ano_fim} (remuneração total do órgão dividida pelo número médio de membros, remunerados ou não)?",
+        "Dividindo a remuneração total {orgao_de} em {ano_fim} pelo número médio de membros do órgão (remunerados ou não), qual o valor por membro?",
+        "Quanto recebeu, em média, cada membro {orgao_de} no exercício de {ano_fim}, considerando a remuneração total do órgão e o número médio de membros, remunerados ou não?"
+      ]
+    },
+    "participacao": {
+      "csv": "participacao_sociedade",
+      "secao": "6.4",
+      "resposta": "percentual",
+      "rotulos": [
+        "{sociedade_curta}"
+      ],
+      "parafrases": [
+        "Qual a participação percentual da companhia na sociedade {sociedade}?",
+        "Quantos por cento da sociedade {sociedade} pertencem à companhia?",
+        "Qual o percentual detido pela companhia em {sociedade}?"
+      ]
+    },
+    "sem_resposta": {
+      "csv": "participacao_sociedade",
+      "secao": null,
+      "resposta": "nao_informado",
+      "rotulos": [],
+      "parafrases": [
+        "Qual a participação percentual da companhia na sociedade {sociedade}?",
+        "Quantos por cento da sociedade {sociedade} pertencem à companhia?",
+        "Qual o percentual detido pela companhia em {sociedade}?"
+      ]
+    }
+  },
+  "_historico": [
+    "1.0-rascunho (12/11/2026): versão inicial.",
+    "1.1-rascunho (12/11/2026): após a conferência do piloto pelo autor — membros_orgao e remuneracao_media passam a dizer 'número médio de membros, remunerados ou não'; comitês com resposta 'não' excluídos quando 'Outros Comitês' sugere a mesma função (gerar_freqa.py)."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "data": "2026-11-13T12:33:27+00:00",
+ "arquivos": {
+  "plano_analise.md": "42f58ad11949ea10fdb8fcf1d8ccefdf9a9cd6ca642a47de1041654d518a27fa",
+  "dados/freqa_v1/teste.jsonl": "22ba9b1266c09634a73ec45e6c2cdad3f3a82b39f6dfebc95b41ff4d88789414",
+  "dados/freqa_v1/dev.jsonl": "70fc7e603d7f0405f9cae704d8c2473a639bb55867c20852d106eb67541ed7c0",
+  "dados/freqa_v1/parafrases.jsonl": "fa52a3bd538221348f9ebb7155caefee7ec7d74b5183b175b939d926afc700e2",
+  "dados/reconstituidos_2025.jsonl": "8437f7dbcfb3b85d7412b95046bf99b74904c5cada2407baa395f6b5bcf7fb81",
+  "prompts/resposta_v2.md": "4ec360353ee9aa95a870c1f5179e562be61e09e37eb479438e361f3da26942fe",
+  "perguntas/condicao_automatica.json": "aec0d28b89a069583573ca7f48c037340617b82990257cc53a6340888e23830a",
+  "rodar.py": "2e5fb047307c77cbe855cbbf320b0dab621aeacab9687057c7141045090b0967",
+  "rodar_api.py": "3a1e0a4436c4faa5901849b4634064449147e3d677298a9a19ce36504d15b572",
+  "indexar.py": "008dbf3a954fcf4b77cc911e8f3324faa5efe10debbabbc479ad8a18b6cce40c",
+  "denso.py": "bb800849ccc4eed546152b09b56627c66799dd83653b49337c334fcef681651e",
+  "avaliar.py": "b020558271bb5e34a626896a5d414fcba6a9bba5ff6642e836b61d582eab1385",
+  "avaliar_recuperacao.py": "3330664f6c1b42e19a3354e093b5098ec5ec09429c1cc6f1e0dddf2fb1640f8b"
+ }
+}
